@@ -15,3 +15,6 @@ __pycache__/
 
 # Generated output
 output/
+
+# commit methods
+commit_methods.txt
