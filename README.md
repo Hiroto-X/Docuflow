@@ -11,3 +11,19 @@ flowchart TD
     G --> H[excel_exporter.py]
     H --> I[Excel Spreadsheet]
 ```
+
+## Project Files
+
+| File | Responsibility |
+|---|---|
+| `main.py` | Controls the entire workflow |
+| `pdf_reader.py` | Reads text from PDF files |
+| `extractor.py` | Sends extracted text to the AI model |
+| `validator.py` | Checks whether extracted data is valid |
+| `excel_exporter.py` | Converts validated data into Excel |
+| `config.py` | Loads configuration and environment variables |
+| `tests/` | Contains tests for individual components |
+| `.env` | Stores API keys and secrets |
+| `.env.example` | Shows which environment variables are required |
+| `requirements.txt` | Lists Python dependencies |
+| `README.md` | Explains the project and how to run it |
